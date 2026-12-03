@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-03",
-  "weekday": "木",
+  "date": "2026-12-04",
+  "weekday": "金",
   "business_day": true,
-  "generated_at": "2026-12-03T08:00:37+09:00",
-  "all_unregistered": false,
+  "generated_at": "2026-12-04T08:00:32+09:00",
+  "all_unregistered": true,
   "locations": [
     {
       "no": 1,
       "name": "新木場",
-      "status": "open",
+      "status": "closed",
       "order": 1
     },
     {
       "no": 2,
       "name": "シーサイド",
-      "status": "open",
+      "status": "closed",
       "order": 2
     },
     {
@@ -26,79 +26,79 @@
     {
       "no": 4,
       "name": "新川",
-      "status": "open",
+      "status": "closed",
       "order": 4
     },
     {
       "no": 6,
       "name": "京橋",
-      "status": "open",
+      "status": "closed",
       "order": 5
     },
     {
       "no": 7,
       "name": "岩本町",
-      "status": "open",
+      "status": "closed",
       "order": 6
     },
     {
       "no": 8,
       "name": "KONO",
-      "status": "open",
+      "status": "closed",
       "order": 7
     },
     {
       "no": 9,
       "name": "札ノ辻",
-      "status": "open",
+      "status": "closed",
       "order": 8
     },
     {
       "no": 11,
       "name": "麹町",
-      "status": "open",
+      "status": "closed",
       "order": 9
     },
     {
       "no": 13,
       "name": "公園",
-      "status": "open",
+      "status": "closed",
       "order": 10
     },
     {
       "no": 14,
       "name": "竹芝",
-      "status": "open",
+      "status": "closed",
       "order": 11
     },
     {
       "no": 15,
       "name": "コムチュア",
-      "status": "open",
+      "status": "closed",
       "order": 12
     },
     {
       "no": 16,
       "name": "青山",
-      "status": "open",
+      "status": "closed",
       "order": 13
     },
     {
       "no": 17,
       "name": "芝郵便局",
-      "status": "open",
+      "status": "closed",
       "order": 14
     },
     {
       "no": 18,
       "name": "西新橋",
-      "status": "open",
+      "status": "closed",
       "order": 15
     },
     {
       "no": 20,
       "name": "飯田橋",
-      "status": "open",
+      "status": "closed",
       "order": 16
     },
     {
@@ -116,67 +116,67 @@
     {
       "no": 24,
       "name": "高輪",
-      "status": "open",
+      "status": "closed",
       "order": 19
     },
     {
       "no": 25,
       "name": "道玄坂",
-      "status": "open",
+      "status": "closed",
       "order": 20
     },
     {
       "no": 26,
       "name": "レバレジーズ24F",
-      "status": "open",
+      "status": "closed",
       "order": 21
     },
     {
       "no": 27,
       "name": "レバレジーズ25F",
-      "status": "open",
+      "status": "closed",
       "order": 22
     },
     {
       "no": 28,
       "name": "サクラステージ25F",
-      "status": "open",
+      "status": "closed",
       "order": 23
     },
     {
       "no": 29,
       "name": "サクラステージ26F",
-      "status": "open",
+      "status": "closed",
       "order": 24
     },
     {
       "no": 30,
       "name": "中里",
-      "status": "open",
+      "status": "closed",
       "order": 25
     },
     {
       "no": 31,
       "name": "広尾",
-      "status": "open",
+      "status": "closed",
       "order": 26
     },
     {
       "no": 32,
       "name": "バルペピート",
-      "status": "open",
+      "status": "closed",
       "order": 27
     },
     {
       "no": 33,
       "name": "日本大通り",
-      "status": "open",
+      "status": "closed",
       "order": 28
     },
     {
       "no": 34,
       "name": "新山下",
-      "status": "open",
+      "status": "closed",
       "order": 29
     }
   ]
