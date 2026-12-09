@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-09",
-  "weekday": "水",
+  "date": "2026-12-10",
+  "weekday": "木",
   "business_day": true,
-  "generated_at": "2026-12-09T08:00:17+09:00",
+  "generated_at": "2026-12-10T07:09:41+09:00",
   "all_unregistered": false,
   "locations": [
     {
@@ -20,7 +20,7 @@
     {
       "no": 3,
       "name": "晴海",
-      "status": "open",
+      "status": "closed",
       "order": 3
     },
     {
@@ -164,7 +164,7 @@
     {
       "no": 32,
       "name": "バルペピート",
-      "status": "closed",
+      "status": "open",
       "order": 27
     },
     {
