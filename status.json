@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-16",
-  "weekday": "水",
+  "date": "2026-12-17",
+  "weekday": "木",
   "business_day": true,
-  "generated_at": "2026-12-16T08:00:16+09:00",
+  "generated_at": "2026-12-17T07:03:05+09:00",
   "all_unregistered": false,
   "locations": [
     {
@@ -20,7 +20,7 @@
     {
       "no": 3,
       "name": "晴海",
-      "status": "open",
+      "status": "closed",
       "order": 3
     },
     {
@@ -38,7 +38,7 @@
     {
       "no": 7,
       "name": "岩本町",
-      "status": "open",
+      "status": "closed",
       "order": 6
     },
     {
@@ -128,7 +128,7 @@
     {
       "no": 26,
       "name": "レバレジーズ24F",
-      "status": "open",
+      "status": "closed",
       "order": 21
     },
     {
@@ -164,7 +164,7 @@
     {
       "no": 32,
       "name": "バルペピート",
-      "status": "open",
+      "status": "closed",
       "order": 27
     },
     {
