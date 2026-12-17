@@ -2,7 +2,7 @@
   "date": "2026-12-18",
   "weekday": "金",
   "business_day": true,
-  "generated_at": "2026-12-18T08:00:20+09:00",
+  "generated_at": "2026-12-18T08:42:51+09:00",
   "all_unregistered": false,
   "locations": [
     {
@@ -128,7 +128,7 @@
     {
       "no": 26,
       "name": "レバレジーズ24F",
-      "status": "open",
+      "status": "closed",
       "order": 21
     },
     {
