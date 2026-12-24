@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-24",
-  "weekday": "木",
+  "date": "2026-12-25",
+  "weekday": "金",
   "business_day": true,
-  "generated_at": "2026-12-24T08:00:33+09:00",
+  "generated_at": "2026-12-25T07:03:32+09:00",
   "all_unregistered": false,
   "locations": [
     {
@@ -164,7 +164,7 @@
     {
       "no": 32,
       "name": "バルペピート",
-      "status": "open",
+      "status": "closed",
       "order": 27
     },
     {
